@@ -1,0 +1,25 @@
+{
+  "index_patterns": ["threatlens-indicators*"],
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0,
+      "refresh_interval": "5s"
+    },
+    "mappings": {
+      "properties": {
+        "value":              { "type": "keyword" },
+        "type":               { "type": "keyword" },
+        "severity_score":     { "type": "float" },
+        "confidence":         { "type": "float" },
+        "country":            { "type": "keyword" },
+        "first_seen":         { "type": "date" },
+        "last_seen":          { "type": "date" },
+        "tags":               { "type": "keyword" },
+        "attack_techniques":  { "type": "keyword" },
+        "source":             { "type": "keyword" },
+        "description":        { "type": "text" }
+      }
+    }
+  }
+}
